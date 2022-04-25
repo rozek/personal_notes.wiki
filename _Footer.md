@@ -1,1 +1,1 @@
-Disclaimer: this page is for my own personal use only - it's "work-in-progress", the contents may be untested or even wrong: use any contents at your own risk!
+Disclaimer: this page is for my own personal use only - contents are "work-in-progress" and may be untested or even wrong: if you plan to use any information presented here, you will do so at your own risk!
